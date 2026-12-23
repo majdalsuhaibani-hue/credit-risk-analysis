@@ -1,4 +1,3 @@
-# credit-risk-analysis
 # Credit Risk Analysis
 
 I built this project to understand what makes some borrowers more likely to default on their loans.
